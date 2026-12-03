@@ -11,7 +11,7 @@ Before I joined CUHK, I got my computer science degree at Peking University and 
 ## Research Interests
 
 - Data-driven Scientific Discovery
-- Using Computational Approaches to learn sociological concepts
+- Computational Sociology of Meaning and Measurement
 - Social, Cultural, and Behavioral Modeling
 - Exploring Social Trust with RELATIONAL & STRUCTURAL Perspectives
 
