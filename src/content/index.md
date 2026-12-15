@@ -2,9 +2,9 @@
 output: index.html
 ---
 
-## About me
+## Biography
 
-Welcome to my academic website! I am currently pursuing a PhD degree in Sociology with a concentration in computational social science at the Chinese University of Hong Kong (CUHK). My recent research focuses on social trust, social perception, and LLM social simulation.
+I am PhD Candidate of Sociology at the Chinese University of Hong Kong (CUHK) and, a fellow at the Computational Social Science Laboratory. 
 
 Before I joined CUHK, I got my computer science degree at Peking University and worked at Tencent for three years. I believe motivation is the most powerful strength to drive one person onside, and I am thrilled to work with those self-motivated and well-organized person.
 
