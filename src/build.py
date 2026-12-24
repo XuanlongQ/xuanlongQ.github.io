@@ -11,7 +11,7 @@ Dependencies: pip3 install markdown  (see src/requirements.txt)
 Each page is a Markdown file with a small front-matter header:
 
     ---
-    output: Others/index.html       # required: where the generated HTML goes
+    output: Publications/index.html # required: where the generated HTML goes
     page_title: Relevant Materials  # optional: <h1> in the page header
     page_lead: ...                  # optional: intro line under the page title
     title: ...                      # optional: <title> (default: page title | name)
@@ -53,7 +53,7 @@ FRONT_MATTER = re.compile(r"\A---[ \t]*\n(.*?)\n---[ \t]*\n?", re.S)
 NAV = [
     ("/", "Home", "index.html"),
     ("/Media/", "Media", "Media/index.html"),
-    ("/Others/", "Others", "Others/index.html"),
+    ("/Publications/", "Publications", "Publications/index.html"),
 ]
 
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun",

@@ -40,3 +40,7 @@ title: Xuanlong QIN（秦宣龙） | Computational Sociology
 ## Others
 
 This year I will serve as teaching assistant for SOCI 3238: Digital Sociology.
+
+### Tutorial materials
+
+All my tutorial materials can be found on <a target="_blank" rel="noopener" href="https://xuanlongq.github.io/Tutorials/">GitHub Pages</a>.
